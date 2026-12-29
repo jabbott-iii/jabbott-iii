@@ -1,13 +1,28 @@
-<img width="2400" height="400" alt="banner-stats" src="https://github.com/user-attachments/assets/17b1bfa3-6c75-495a-84a1-090793a58f1b" />
+### Joseph Abbott (`jabbott-iii`)
+
+Systems and tooling engineer building in **Rust** and **Go** — focused on native CLI/TUI applications, developer tooling, and **Model Context Protocol (MCP)** agent infrastructure.
+
+[![crates.io](https://img.shields.io/badge/crates.io-Packages-DEA584?style=flat&logo=rust&logoColor=black)](https://crates.io/users/jabbott-iii)
+[![Email](https://img.shields.io/badge/Email-Contact-4B5563?style=flat&logo=gmail&logoColor=white)](mailto:code.jabbott.iii@gmail.com)
+
+---
+
+### Featured Ecosystem: [Ishkur-Labs](https://github.com/Ishkur-Labs)
+*Creator & Lead Maintainer* — Open-source Rust Cargo workspaces for MCP servers and agent workflows, published on `crates.io`.
+
+| Repository | Focus | Crates |
+|---|---|---|
+| [**`<org>/mcp-servers`**](https://github.com/Ishkur-Labs/mcp-servers) | Focused, read-first MCP servers built on a shared `mcp-core` guardrail and telemetry library. | [![crates.io](https://img.shields.io/crates/v/<prefix>-mcp-core.svg)](https://crates.io/crates/<prefix>-mcp-core) |
+| [**`<org>/agents`**](https://github.com/Ishkur-Labs/agents) | Rust agent workflows, shared LLM/tracing core, and deterministic evaluation harnesses consuming MCP tools. | [![crates.io](https://img.shields.io/crates/v/<prefix>-agent-core.svg)](https://crates.io/crates/<prefix>-agent-core) |
+
+---
+
+### Open-Source Contributions
+
+| Project | Scope |
+|---|---|
+| [**`saivedant169/AegisFlow`**](https://github.com/saivedant169/AegisFlow) | Local-first Go policy gateway governing coding agent actions across MCP, shell, SQL, and GitHub. |
+| [**`afreidah/s3-orchestrator`**](https://github.com/afreidah/s3-orchestrator) | Multi-cloud S3 storage orchestration layer written in Go. |
+
 
 ![Metrics](/github-metrics.svg)
-
-<img width="2400" height="400" alt="banner-custom-languages" src="https://github.com/user-attachments/assets/0c4e3618-2c44-4eb8-9844-c13b1aef4753" />
-
-### [Lunite](https://lunite-lang.org/) - Scripting language designed for total memory safety, embedding in rust repositories, AI token efficiency, and AI coding accuracy.
-
-<img width="2400" height="400" alt="banner-llm-skills-and-rules" src="https://github.com/user-attachments/assets/c85c0ce0-4e73-4998-a2d3-fab6cee60714" />
-
-### [LLM | Claude Code | Rules](https://github.com/jabbott-iii/Doctrina/tree/main/rules)
-
-### [LLM | Claude Code | Skills](https://github.com/jabbott-iii/Doctrina/tree/main/skills)
