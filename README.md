@@ -1,9 +1,13 @@
 ### Joseph Abbott (`jabbott-iii`)
 
-Systems and tooling engineer building in **Rust** and **Go** — focused on native CLI/TUI applications, developer tooling, and **Model Context Protocol (MCP)** agent infrastructure.
+Software engineer building developer tools and AI agent infrastructure (MCP) in **Rust** and **Go**. By day I'm a Senior Field Engineer in IT at Lockheed Martin, keeping Linux servers and VMs patched and running.
 
-[![crates.io](https://img.shields.io/badge/crates.io-Packages-DEA584?style=flat&logo=rust&logoColor=black)](https://crates.io/users/jabbott-iii)
+B.S. Software Engineeringtructure.
+
+[![Resume](https://img.shields.io/badge/Resume-jabbott.dev-2F855A?style=flat)](https://jabbott.dev/resume/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat)](https://www.linkedin.com/in/josephabbottiii)
 [![Email](https://img.shields.io/badge/Email-Contact-4B5563?style=flat&logo=gmail&logoColor=white)](mailto:code.jabbott.iii@gmail.com)
+[![crates.io](https://img.shields.io/badge/crates.io-Packages-DEA584?style=flat&logo=rust&logoColor=black)](https://crates.io/users/jabbott-iii)mail.com)
 
 ---
 
@@ -18,11 +22,16 @@ Systems and tooling engineer building in **Rust** and **Go** — focused on nati
 ---
 
 ### Open-Source Contributions
+Five merged pull requests across three projects.
 
-| Project | Scope |
+| Project | What I contributed |
 |---|---|
-| [**`saivedant169/AegisFlow`**](https://github.com/saivedant169/AegisFlow) | Local-first Go policy gateway governing coding agent actions across MCP, shell, SQL, and GitHub. |
-| [**`afreidah/s3-orchestrator`**](https://github.com/afreidah/s3-orchestrator) | Multi-cloud S3 storage orchestration layer written in Go. |
+| [**InfraCanvas**](https://github.com/bytestrix/InfraCanvas)<br>Live map of Docker and Kubernetes infrastructure | Added a browser terminal and start, stop, and restart controls for LXD and Incus containers ([#12](https://github.com/bytestrix/InfraCanvas/pull/12)), made local Kubernetes config discovery visible and optional ([#19](https://github.com/bytestrix/InfraCanvas/pull/19)), and built the Machines and Clusters pages ([#21](https://github.com/bytestrix/InfraCanvas/pull/21)). |
+| [**s3-orchestrator**](https://github.com/afreidah/s3-orchestrator)<br>Multi-cloud S3 storage layer in Go | Moved the backing services of both local demos, including PostgreSQL, Redis, Prometheus, and Grafana, from Docker Compose into Nomad and Kubernetes ([#1682](https://github.com/afreidah/s3-orchestrator/pull/1682)). |
+| [**AegisFlow**](https://github.com/saivedant169/AegisFlow)<br>Policy gateway for AI coding agents, in Go | Added JSON output, with tests, to the `aegisctl usage` command ([#140](https://github.com/saivedant169/AegisFlow/pull/140)). |
 
+---
 
-![Metrics](/github-metrics.svg)
+### How I Work With AI
+
+I pair with AI coding agents, mainly Claude Code. I make the design decisions, review each change, and commit it myself. The rules and skills I give them are public in [Doctrina](https://github.com/jabbott-iii/Doctrina), and CI runs tests, lints, and fuzzing on Nadir, Cargobay, and Lunite.
