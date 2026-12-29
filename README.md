@@ -2,12 +2,12 @@
 
 Software engineer building developer tools and AI agent infrastructure (MCP) in **Rust** and **Go**. By day I'm a Senior Field Engineer in IT at Lockheed Martin, keeping Linux servers and VMs patched and running.
 
-B.S. Software Engineeringtructure.
+B.S. Software Engineering
 
 [![Resume](https://img.shields.io/badge/Resume-jabbott.dev-2F855A?style=flat)](https://jabbott.dev/resume/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat)](https://www.linkedin.com/in/josephabbottiii)
 [![Email](https://img.shields.io/badge/Email-Contact-4B5563?style=flat&logo=gmail&logoColor=white)](mailto:code.jabbott.iii@gmail.com)
-[![crates.io](https://img.shields.io/badge/crates.io-Packages-DEA584?style=flat&logo=rust&logoColor=black)](https://crates.io/users/jabbott-iii)mail.com)
+[![crates.io](https://img.shields.io/badge/crates.io-Packages-DEA584?style=flat&logo=rust&logoColor=black)](https://crates.io/users/jabbott-iii)
 
 ---
 
