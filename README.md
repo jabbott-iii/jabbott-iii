@@ -12,7 +12,7 @@ B.S. Software Engineering
 ---
 
 ### Featured Ecosystem: [Ishkur-Labs](https://github.com/Ishkur-Labs)
-*Creator & Lead Maintainer* — Open-source Rust Cargo workspaces for MCP servers and agent workflows, published on `crates.io`.
+*Creator & Lead Maintainer* — Open-source Rust Cargo workspaces for MCP servers and agent workflows, soon to be published on `crates.io`.
 
 | Repository | Focus | Crates |
 |---|---|---|
