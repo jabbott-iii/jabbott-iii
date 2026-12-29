@@ -12,8 +12,8 @@ Systems and tooling engineer building in **Rust** and **Go** — focused on nati
 
 | Repository | Focus | Crates |
 |---|---|---|
-| [**`<org>/mcp-servers`**](https://github.com/Ishkur-Labs/mcp-servers) | Focused, read-first MCP servers built on a shared `mcp-core` guardrail and telemetry library. | [![crates.io](https://img.shields.io/crates/v/<prefix>-mcp-core.svg)](https://crates.io/crates/<prefix>-mcp-core) |
-| [**`<org>/agents`**](https://github.com/Ishkur-Labs/agents) | Rust agent workflows, shared LLM/tracing core, and deterministic evaluation harnesses consuming MCP tools. | [![crates.io](https://img.shields.io/crates/v/<prefix>-agent-core.svg)](https://crates.io/crates/<prefix>-agent-core) |
+| [**`Ishkur-Labs/mcp-servers`**](https://github.com/Ishkur-Labs/mcp-servers) | Focused, read-first MCP servers built on a shared `mcp-core` guardrail and telemetry library. | [![crates.io](https://img.shields.io/crates/v/<prefix>-mcp-core.svg)](https://crates.io/crates/<prefix>-mcp-core) |
+| [**`Ishkur-Labs/agents`**](https://github.com/Ishkur-Labs/agents) | Rust agent workflows, shared LLM/tracing core, and deterministic evaluation harnesses consuming MCP tools. | [![crates.io](https://img.shields.io/crates/v/ishkur-agent-core.svg)](https://crates.io/crates/<prefix>-agent-core) |
 
 ---
 
