@@ -34,4 +34,13 @@ Five merged pull requests across three projects.
 
 ### How I Work With AI
 
-I pair with AI coding agents, mainly Claude Code. I make the design decisions, review each change, and commit it myself. The rules and skills I give them are public in [Doctrina](https://github.com/jabbott-iii/Doctrina), and CI runs tests, lints, and fuzzing on Nadir, Cargobay, and Lunite.
+I pair with AI coding agents, mainly Claude Code. I make the design decisions, review each change, and commit it myself. The rules and skills I give them are public in [Doctrina](https://github.com/jabbott-iii/Doctrina). CI runs tests, lints, and fuzzing on applicable repositories with github actions.
+
+---
+
+### My Websites
+
+| Website | Purpose |
+|---|---|
+| [**jabbott.dev**](https://jabbott.dev/) | My personal portfolio and promotion website. |
+| [**lunite-lang.org**](https://lunite-lang.org/) | A website for understanding and using the embedded rust application scripting language, lunite. |
